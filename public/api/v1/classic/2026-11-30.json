@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "kind": "haiku",
+  "source": "master",
+  "author": "与謝蕪村",
+  "sourceUrl": "https://www.city.osaka.lg.jp/miyakojima/page/0000083259.html",
+  "translations": {
+    "ja": [
+      "なの花や",
+      "月は東に",
+      "日は西に"
+    ],
+    "zh": [
+      "油菜花开",
+      "月在东",
+      "日在西"
+    ],
+    "en": [
+      "Rapeseed in bloom—",
+      "the moon in the east,",
+      "the sun in the west."
+    ]
+  }
+}

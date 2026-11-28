@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "石畳",
+      "鳩の足音",
+      "冬の朝"
+    ],
+    "zh": [
+      "石板路上",
+      "鸽子的脚步声",
+      "冬日清晨"
+    ],
+    "en": [
+      "Stone paving—",
+      "a pigeon’s footsteps",
+      "winter morning"
+    ]
+  }
+}
