@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "冬晴れや",
+      "竿に干す布",
+      "日に匂ふ"
+    ],
+    "zh": [
+      "冬日晴",
+      "竹竿晾着布",
+      "阳光有香"
+    ],
+    "en": [
+      "Winter sunlight—",
+      "a cloth on the bamboo pole",
+      "smells of the sun"
+    ]
+  }
+}

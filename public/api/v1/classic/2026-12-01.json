@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "kind": "haiku",
+  "source": "master",
+  "author": "松尾芭蕉",
+  "sourceUrl": "https://www.town.hiraizumi.iwate.jp/heritage/history/kanren.html",
+  "translations": {
+    "ja": [
+      "夏草や",
+      "兵どもが",
+      "夢の跡"
+    ],
+    "zh": [
+      "夏草萋萋",
+      "战士们",
+      "梦的遗迹"
+    ],
+    "en": [
+      "Summer grasses—",
+      "where warriors",
+      "once dreamed."
+    ]
+  }
+}
