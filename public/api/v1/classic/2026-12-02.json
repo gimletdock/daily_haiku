@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "kind": "haiku",
+  "source": "master",
+  "author": "与謝蕪村",
+  "sourceUrl": "https://www.city.osaka.lg.jp/miyakojima/page/0000083259.html",
+  "translations": {
+    "ja": [
+      "春風や",
+      "堤長うして",
+      "家遠し"
+    ],
+    "zh": [
+      "春风吹啊",
+      "长长的堤岸",
+      "家还很远"
+    ],
+    "en": [
+      "The spring wind—",
+      "the long riverbank,",
+      "home still far off."
+    ]
+  }
+}
