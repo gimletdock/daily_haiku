@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "kind": "haiku",
+  "source": "master",
+  "author": "松尾芭蕉",
+  "sourceUrl": "https://www.city.shinjo.yamagata.jp/k001/020/010/050/020/2585.html",
+  "translations": {
+    "ja": [
+      "五月雨を",
+      "あつめて早し",
+      "最上川"
+    ],
+    "zh": [
+      "汇聚梅雨",
+      "奔流湍急",
+      "最上川"
+    ],
+    "en": [
+      "Gathering the summer rains,",
+      "how swiftly it runs—",
+      "the Mogami River."
+    ]
+  }
+}

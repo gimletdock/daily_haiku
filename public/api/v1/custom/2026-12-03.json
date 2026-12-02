@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "冬霧に",
+      "自転車の鈴",
+      "ひとつ鳴る"
+    ],
+    "zh": [
+      "冬雾里",
+      "自行车铃",
+      "响了一声"
+    ],
+    "en": [
+      "In winter fog",
+      "a bicycle bell",
+      "rings once"
+    ]
+  }
+}
