@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "kind": "cocktail",
+  "source": "recipe",
+  "sourceUrl": "https://iba-world.com/iba-cocktail/kir/",
+  "translations": {
+    "ja": [
+      "キール",
+      "辛口白ワイン90mL、カシスリキュール10mL",
+      "カシスに白ワインを注ぐ"
+    ],
+    "zh": [
+      "基尔",
+      "干白90毫升、黑醋栗利口酒10毫升",
+      "先倒利口酒，再加干白"
+    ],
+    "en": [
+      "Kir",
+      "90mL dry white wine, 10mL crème de cassis",
+      "Top cassis with wine"
+    ]
+  }
+}
