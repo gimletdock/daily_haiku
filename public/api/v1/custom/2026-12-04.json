@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "冬時雨",
+      "濡れ落ち葉から",
+      "土の香よ"
+    ],
+    "zh": [
+      "冬雨轻落",
+      "湿叶透土香",
+      "气息清冷"
+    ],
+    "en": [
+      "winter drizzle—",
+      "from the wet fallen leaves",
+      "the smell of earth"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "kind": "haiku",
+  "source": "master",
+  "author": "松尾芭蕉",
+  "sourceUrl": "https://wp.haiku-hia.com/about_haiku/basho300/archives/300-02.html",
+  "translations": {
+    "ja": [
+      "古池や",
+      "蛙飛びこむ",
+      "水の音"
+    ],
+    "zh": [
+      "古池啊",
+      "青蛙一跃",
+      "一声水响"
+    ],
+    "en": [
+      "The old pond—",
+      "a frog leaps in",
+      "and water sounds."
+    ]
+  }
+}
