@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "kind": "cocktail",
+  "source": "recipe",
+  "sourceUrl": "https://iba-world.com/iba-cocktail/black-russian/",
+  "translations": {
+    "ja": [
+      "ブラック・ルシアン",
+      "ウォッカ50mL、コーヒーリキュール20mL",
+      "氷の入ったロックグラスで軽く混ぜる"
+    ],
+    "zh": [
+      "黑俄罗斯",
+      "伏特加50毫升、咖啡利口酒20毫升",
+      "倒入冰块杯中，轻搅"
+    ],
+    "en": [
+      "Black Russian",
+      "50mL vodka, 20mL coffee liqueur",
+      "Stir over ice"
+    ]
+  }
+}
