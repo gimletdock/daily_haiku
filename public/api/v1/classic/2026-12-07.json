@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "kind": "haiku",
+  "source": "master",
+  "author": "正岡子規",
+  "sourceUrl": "https://www.city.matsuyama.ehime.jp/shicho/kaiken/H29/kisyakaikenn0509.html",
+  "translations": {
+    "ja": [
+      "柿くへば",
+      "鐘が鳴るなり",
+      "法隆寺"
+    ],
+    "zh": [
+      "一口柿子",
+      "钟声响了",
+      "法隆寺"
+    ],
+    "en": [
+      "I bite a persimmon—",
+      "the bell rings",
+      "at Hōryū-ji."
+    ]
+  }
+}
