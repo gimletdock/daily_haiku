@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "kind": "haiku",
+  "source": "backup",
+  "translations": {
+    "ja": [
+      "冬の星",
+      "終バスの窓",
+      "指の跡"
+    ],
+    "zh": [
+      "冬夜星",
+      "末班车的窗上",
+      "一道指痕"
+    ],
+    "en": [
+      "Winter stars—",
+      "a finger mark",
+      "on the last bus window."
+    ]
+  }
+}

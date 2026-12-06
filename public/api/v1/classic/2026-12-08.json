@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "kind": "haiku",
+  "source": "master",
+  "author": "与謝蕪村",
+  "sourceUrl": "https://www.city.osaka.lg.jp/miyakojima/page/0000083259.html",
+  "translations": {
+    "ja": [
+      "春の海",
+      "終日のたり",
+      "のたりかな"
+    ],
+    "zh": [
+      "春海",
+      "一整日悠悠",
+      "悠悠起伏"
+    ],
+    "en": [
+      "The spring sea",
+      "rolling gently all day,",
+      "roll after roll."
+    ]
+  }
+}
