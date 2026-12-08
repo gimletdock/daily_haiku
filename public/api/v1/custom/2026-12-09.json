@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "kind": "haiku",
+  "source": "backup",
+  "translations": {
+    "ja": [
+      "冬の朝",
+      "急須のふたに",
+      "湯気ひとつ"
+    ],
+    "zh": [
+      "冬日清晨",
+      "茶壶盖上",
+      "一缕白汽"
+    ],
+    "en": [
+      "Winter morning—",
+      "from the teapot lid",
+      "a single wisp of steam."
+    ]
+  }
+}
