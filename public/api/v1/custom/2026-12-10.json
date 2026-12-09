@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "白菜の",
+      "芯の冷たさ",
+      "手にしみる"
+    ],
+    "zh": [
+      "白菜芯",
+      "一缕寒意",
+      "渗入掌心"
+    ],
+    "en": [
+      "the cabbage core—",
+      "a thread of chill",
+      "seeps into my palm"
+    ]
+  }
+}
