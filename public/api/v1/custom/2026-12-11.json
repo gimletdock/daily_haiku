@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "kind": "haiku",
+  "source": "backup",
+  "translations": {
+    "ja": [
+      "冬の月",
+      "湯呑みの底に",
+      "茶のひかり"
+    ],
+    "zh": [
+      "冬夜月",
+      "杯底的残茶",
+      "微微有光"
+    ],
+    "en": [
+      "Winter moon—",
+      "a gleam of tea",
+      "at the bottom of the cup."
+    ]
+  }
+}
