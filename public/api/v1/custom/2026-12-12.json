@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "kind": "cocktail",
+  "source": "recipe",
+  "sourceUrl": "https://iba-world.com/iba-cocktail/garibaldi/",
+  "translations": {
+    "ja": [
+      "ガリバルディ",
+      "カンパリ45mL、生搾りオレンジ120mL",
+      "氷入りグラスに注ぎ、くし切りオレンジを添える"
+    ],
+    "zh": [
+      "加里波第",
+      "金巴利45毫升、鲜橙汁120毫升",
+      "倒入加冰高球杯，饰橙角"
+    ],
+    "en": [
+      "Garibaldi",
+      "45mL Campari, 120mL fresh OJ",
+      "Over ice, orange wedge"
+    ]
+  }
+}
