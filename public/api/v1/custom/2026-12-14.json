@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "雪の粒",
+      "肩にひとひら",
+      "音もなく"
+    ],
+    "zh": [
+      "雪粒轻落",
+      "肩头一片",
+      "悄无声息"
+    ],
+    "en": [
+      "Fine snow",
+      "one flake on my shoulder",
+      "without a sound"
+    ]
+  }
+}
