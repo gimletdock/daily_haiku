@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-15",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "雪しずか",
+      "鞍に積もりて",
+      "息白し"
+    ],
+    "zh": [
+      "雪絮轻轻",
+      "单车座渐白",
+      "呵气成雾"
+    ],
+    "en": [
+      "Snow falls quietly",
+      "the bicycle saddle whitens",
+      "my breath fogs"
+    ]
+  }
+}
