@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "kind": "haiku",
+  "source": "backup",
+  "translations": {
+    "ja": [
+      "冬の風",
+      "波止場の綱が",
+      "きしみだす"
+    ],
+    "zh": [
+      "冬风起",
+      "码头的系船绳",
+      "吱呀响了"
+    ],
+    "en": [
+      "Winter wind—",
+      "the mooring rope",
+      "begins to creak."
+    ]
+  }
+}
