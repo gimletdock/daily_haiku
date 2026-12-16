@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "冬時雨",
+      "自転車の鞍",
+      "冷たくて"
+    ],
+    "zh": [
+      "冬雨",
+      "自行车座",
+      "冷冰冰"
+    ],
+    "en": [
+      "winter drizzle—",
+      "the bicycle saddle",
+      "cold to the touch"
+    ]
+  }
+}
