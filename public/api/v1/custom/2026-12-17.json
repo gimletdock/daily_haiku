@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "枯蓮や",
+      "粉雪打てば",
+      "さらさらと"
+    ],
+    "zh": [
+      "枯荷静立",
+      "细雪轻轻敲",
+      "沙沙细响"
+    ],
+    "en": [
+      "Withered lotus stands—",
+      "powder snow taps it lightly,",
+      "a soft rustling sound."
+    ]
+  }
+}
