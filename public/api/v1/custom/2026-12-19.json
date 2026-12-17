@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "date": "2026-12-19",
+  "kind": "cocktail",
+  "source": "recipe",
+  "sourceUrl": "https://iba-world.com/iba-cocktail/americano/",
+  "translations": {
+    "ja": [
+      "アメリカーノ",
+      "カンパリと赤ベルモット各30mL、ソーダ少々",
+      "氷で軽く混ぜ、オレンジ半切れとレモン皮を添える"
+    ],
+    "zh": [
+      "美式鸡尾酒",
+      "金巴利、甜红味美思各30毫升，少许苏打水",
+      "加冰轻搅，饰半片橙和柠檬皮"
+    ],
+    "en": [
+      "Americano",
+      "Campari & sweet vermouth 30mL each",
+      "Soda splash, stir"
+    ]
+  }
+}
