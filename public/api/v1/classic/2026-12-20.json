@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "kind": "cocktail",
+  "source": "recipe",
+  "sourceUrl": "https://iba-world.com/iba-cocktail/daiquiri/",
+  "translations": {
+    "ja": [
+      "ダイキリ",
+      "キューバ白ラム60mL、生ライム20mL、細目砂糖2バースプーン",
+      "砂糖を溶かし、氷でシェイクして冷えた杯にこす"
+    ],
+    "zh": [
+      "代基里",
+      "古巴白朗姆60毫升、鲜青柠20毫升、两吧勺细糖",
+      "搅至糖溶，加冰摇匀，滤入冰镇杯"
+    ],
+    "en": [
+      "Daiquiri",
+      "White rum 60mL, lime 20mL, 2 barsp sugar",
+      "Shake, strain"
+    ]
+  }
+}
