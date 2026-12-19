@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "霜柱",
+      "踏めば湖辺の",
+      "音ひそか"
+    ],
+    "zh": [
+      "霜柱",
+      "踏过湖畔",
+      "声细碎"
+    ],
+    "en": [
+      "Frost columns—",
+      "each step by the lake",
+      "sounds muffled"
+    ]
+  }
+}
