@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "遠くより",
+      "汽笛の掠る",
+      "冬曇り"
+    ],
+    "zh": [
+      "远远传来",
+      "一声汽笛轻轻擦过",
+      "冬日阴云"
+    ],
+    "en": [
+      "From far off,",
+      "a steam whistle grazes",
+      "the winter overcast"
+    ]
+  }
+}
