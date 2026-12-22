@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "冬至過ぎ",
+      "石畳濡れ",
+      "灯がにじむ"
+    ],
+    "zh": [
+      "冬至已过",
+      "石板微湿",
+      "灯火晕开"
+    ],
+    "en": [
+      "After the winter solstice—",
+      "wet flagstones, and lamplight",
+      "blurring at the edges."
+    ]
+  }
+}
