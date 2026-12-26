@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "布団干す",
+      "陽の届かない",
+      "軒の霜"
+    ],
+    "zh": [
+      "晒棉被",
+      "阳光照不到处",
+      "屋檐的霜"
+    ],
+    "en": [
+      "Airing the futon—",
+      "where the sunlight does not reach,",
+      "frost beneath the eaves"
+    ]
+  }
+}
