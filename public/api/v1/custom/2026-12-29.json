@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-29",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "枯葦を",
+      "分けて川風",
+      "頬に吹く"
+    ],
+    "zh": [
+      "拨开枯苇",
+      "江风徐来",
+      "拂过脸颊"
+    ],
+    "en": [
+      "Parting the dry reeds,",
+      "the river wind slips in",
+      "and brushes my cheek."
+    ]
+  }
+}
