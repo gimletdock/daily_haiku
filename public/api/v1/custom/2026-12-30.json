@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-30",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "紐に吊る",
+      "大根の白",
+      "息白し"
+    ],
+    "zh": [
+      "绳上挂着",
+      "白萝卜的白",
+      "呵气也白"
+    ],
+    "en": [
+      "Hung on a cord,",
+      "the white of a daikon,",
+      "my breath turns white."
+    ]
+  }
+}
