@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-12-31",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "土鍋には",
+      "れんこん煮ゆる",
+      "冬の暮"
+    ],
+    "zh": [
+      "砂锅微沸",
+      "莲藕慢煨",
+      "冬日将暮"
+    ],
+    "en": [
+      "In the clay pot",
+      "lotus root simmers—",
+      "winter dusk"
+    ]
+  }
+}
