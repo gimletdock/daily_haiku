@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2027-01-01",
+  "kind": "haiku",
+  "source": "model",
+  "translations": {
+    "ja": [
+      "冬至過ぎ",
+      "蛇口の水の",
+      "冷たさや"
+    ],
+    "zh": [
+      "冬至刚过",
+      "水龙头的水",
+      "冰凉"
+    ],
+    "en": [
+      "After the winter solstice:",
+      "water from the tap",
+      "turns cold to the touch."
+    ]
+  }
+}
